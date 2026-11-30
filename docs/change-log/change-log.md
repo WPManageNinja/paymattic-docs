@@ -7,6 +7,27 @@ category: "Change Log"
 
 Stay updated with the latest improvements, new features, bug fixes, and performance enhancements in Paymattic.
 
+## Version 4.6.29
+
+_Released on November 26, 2026_
+
+:::tabs
+== ✨ New Features
+- Adds Stripe connect for test and live mode, no API keys to copy.
+- Adds Support for delayed Stripe Checkout payments (SEPA Direct Debit and other bank debits).
+
+== 🚀 Improvements
+- Improves Stripe settings layout: provider, connected account and API keys grouped in one connection card.
+
+== 🐞 Bug Fixes
+- Fixes Payment fields inside column containers not detected, breaking Razorpay checkout.
+- Fixes Phone field not working when the same form is embedded twice on a page.
+- Fixes {pdf.download_link} smartcode printing as plain text in emails.
+- Fixes Raw CSS printed in Invoice PDFs when using {submission.payment_receipt}.
+:::
+
+---
+
 ## Version 4.6.28
 
 _Released on October 9, 2026_

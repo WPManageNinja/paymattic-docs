@@ -157,6 +157,8 @@ New to Paymattic? This glossary brings together all the key terms, features, and
 
 * **Step Form:** A form split into multiple sequential pages. Read the [Step Forms](/create-step-form) documentation.
 
+* **Stripe Connect:** A one-click way to link your Stripe account to Paymattic by signing in to Stripe, with no API keys to copy. You connect Test Mode and Live Mode separately. Read the [Configure Stripe](/configure-stripe) documentation.
+
 * **Subscription Payment:** A recurring charge on a repeating schedule, also called Recurring Payment. Read the [Subscription Payment](/add-subscription-payment-fields) documentation.
 
 * **Sync Subscription Billing:** A User Dashboard permission to refresh billing status from the gateway. Read the [User Dashboard Module](/add-user-dashboard-module) documentation.
