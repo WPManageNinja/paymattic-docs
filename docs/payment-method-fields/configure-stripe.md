@@ -37,6 +37,10 @@ Stripe Connect is the quickest way to link your account. To connect, follow the 
 
 Repeat these steps for the other mode. For example, connect **Test Mode** first to try a payment, then switch to **Live Mode** and connect again before you take real payments.
 
+::: warning Saved API keys are replaced
+Connecting a mode replaces the API keys you saved by hand for that mode. If you switch back to **API keys** later, you need to enter your keys again.
+:::
+
 ::: tip Webhooks with Stripe Connect
 When you connect, Paymattic also creates a webhook in your Stripe account. This webhook does not send every event Paymattic needs, so keep any webhook you added by hand. Make sure it sends all the events listed under **Webhook URL**. Read [Add Stripe Webhooks](#add-stripe-webhooks) to learn more.
 :::

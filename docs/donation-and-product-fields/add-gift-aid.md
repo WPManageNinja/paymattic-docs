@@ -88,6 +88,10 @@ After a donor submits the form with Gift Aid opted in, the admin notification em
 
 ![Admin email with Download Gift Aid Declaration link](/images/donation-and-product-fields/add-gift-aid/email-receive-4.webp)
 
+::: warning Download links expire
+For security, the **Download Gift Aid Declaration** link works for 7 days after the email is sent. After that, or if the link came from an email sent before Paymattic 4.6.29, it shows a **This download link has expired** page. Download the declaration soon after you get the email and keep a copy for your records.
+:::
+
 ::: tip Need Help?
 Our [support team](https://wpmanageninja.com/support-tickets/) is ready to assist with any questions about Gift Aid setup!
 :::

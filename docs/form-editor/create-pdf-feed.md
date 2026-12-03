@@ -108,5 +108,9 @@ And, your PDF Feed will be added to the Admin Email Notification. Now, whenever 
 
 ![](/images/form-editor/create-pdf-feed/Check-the-PDF-Attachments-section-scaled.webp)
 
+::: info PDF download links in emails
+Instead of attaching the file, you can add a download link to your email with the `{pdf.download_link}` smartcode. Since Paymattic 4.6.29, these links use a new, more secure format. Links in emails sent before you updated no longer open the PDF. Instead, they show a **This download link has expired** page, so your customer knows to ask you for a new copy. Emails sent after the update include working links.
+:::
+
 This is how you can create, download, and send on Email a PDF Template feed in your Paymattic. 
 If you have any further questions, concerns, or suggestions, please do not hesitate to contact our [@support team](https://wpmanageninja.com/support-tickets/?utm_source=wpmn&utm_medium=home&utm_campaign=site#/). Thank you.

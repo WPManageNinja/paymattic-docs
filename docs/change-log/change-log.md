@@ -18,12 +18,16 @@ _Released on November 26, 2026_
 
 == 🚀 Improvements
 - Improves Stripe settings layout: provider, connected account and API keys grouped in one connection card.
+- Improves Public PDF download links: links sent before this update show an expired notice instead of an error.
 
 == 🐞 Bug Fixes
 - Fixes Payment fields inside column containers not detected, breaking Razorpay checkout.
 - Fixes Phone field not working when the same form is embedded twice on a page.
 - Fixes {pdf.download_link} smartcode printing as plain text in emails.
 - Fixes Raw CSS printed in Invoice PDFs when using {submission.payment_receipt}.
+- Fixes Payment success integration feeds not running when a payment is confirmed by webhook.
+- Fixes Optional Custom Payment Amount left blank blocking form submission.
+- Fixes Active Pro licenses showing "Activate License" in the menu and "Licence: false" in Debug.
 :::
 
 ---
