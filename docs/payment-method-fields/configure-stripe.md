@@ -30,10 +30,18 @@ Stripe Connect is the quickest way to link your account. To connect, follow the 
 1. Choose **Test Mode** or **Live Mode** from the switch at the top right.
 2. Under **Account connection**, select **Stripe Connect**.
 3. Click the **Connect with Stripe** button. You are taken to Stripe.
-4. Log in to Stripe, choose the account you want to use, and approve the connection.
-5. Stripe sends you back to the **Stripe Settings** page, and a **Stripe account connected.** message appears. Your account now shows as **Connected**.
 
 ![Stripe Connect](/images/payment-method-fields/configure-stripe/stripe-connect-1.webp)
+
+On the Stripe page, enter your Stripe account's email address and click **Continue**. Then log in, choose the account you want to use, and approve the connection. If you don't have a Stripe account yet, you can create one here.
+
+The page says **FluentCart, Inc. uses Stripe for secure payments**. FluentCart, Inc. is the platform that handles the connection for Paymattic, so this is expected. In **Test Mode**, you can also click **Use blank account** to connect a blank test account without filling in any details.
+
+![Stripe Connect sign-in page](/images/payment-method-fields/configure-stripe/stripe-connect-2.webp)
+
+Once you approve, Stripe sends you back to the **Stripe Settings** page, and a **Stripe account connected.** message appears. Your account name now shows with a **Connected** label, along with your role on that Stripe account.
+
+![Stripe account connected](/images/payment-method-fields/configure-stripe/stripe-connect-3.webp)
 
 Repeat these steps for the other mode. For example, connect **Test Mode** first to try a payment, then switch to **Live Mode** and connect again before you take real payments.
 
@@ -46,10 +54,10 @@ When you connect, Paymattic also creates a webhook in your Stripe account. This 
 :::
 
 ::: warning Active subscriptions
-If you switch to Stripe Connect while you still have active Stripe subscriptions, Paymattic shows an **Active Stripe subscriptions found** message. Connect the same Stripe account you used to create those subscriptions. If you connect a different account, you can't refund or manage the old payments and subscriptions from Paymattic.
+If you switch to Stripe Connect while you still have active Stripe subscriptions, Paymattic shows an **Active Stripe subscriptions found** message. Connect the same Stripe account you used to create those subscriptions. If you connect a different account, your existing subscriptions keep charging customers, but Paymattic can no longer track their renewals, cancel them, or issue refunds.
 :::
 
-To disconnect, click the **Disconnect** button on the connected account. Payments in that mode stop until you connect again or add API keys. The payment mode does not change on its own.
+To disconnect, click the **Disconnect** button on the connected account, as shown in the image above. Payments in that mode stop until you connect again or add API keys. The payment mode does not change on its own.
 
 Disconnecting only removes the link from this site. To revoke access fully, remove the app under **Connected apps** in your Stripe Dashboard settings.
 
@@ -136,14 +144,20 @@ The Events recommended by Paymattic are:
 - **customer.subscription.deleted**: Triggers when a customer's subscription is canceled or ends. This could be due to customer action, automatic cancellation, or a failed payment after retries.
 - **Checkout.session.completed**: Triggers when a checkout session is successfully completed. This event confirms that the customer successfully paid for the session.
 - **checkout.session.async_payment_succeeded**: Triggers when a delayed payment, such as SEPA Direct Debit or another bank debit, clears. You need it if you accept bank debits.
+- **checkout.session.async_payment_failed**: Triggers when the bank declines a delayed payment, such as SEPA Direct Debit. Paymattic then marks the payment as failed. You need it if you accept bank debits.
 - **payment_intent.succeeded**: Triggers when a payment succeeds. This helps Paymattic confirm bank transfers and other payment methods.
 - **charge.failed**: Triggers when a charge fails, so Paymattic can mark the payment as failed.
 :::
 
 ::: info Delayed payments (SEPA Direct Debit and other bank debits)
-With Stripe Hosted Checkout, your customers can pay with bank debits such as SEPA Direct Debit. These methods must be turned on in your Stripe account. A bank debit takes a few days to clear, so the payment stays pending at first. Paymattic marks it as paid only when Stripe confirms it through the **checkout.session.async_payment_succeeded** event.
+With Stripe Hosted Checkout, your customers can pay with bank debits such as SEPA Direct Debit. These methods must be turned on in your Stripe account. A bank debit takes a few days to clear, so the payment stays pending at first. Then:
 
-The **Stripe Settings** page shows a **Using SEPA Direct Debit? Update your Stripe webhook.** notice as a reminder. Once you add the event to your webhook, you can close the notice.
+- If the payment clears, Paymattic marks it as paid through the **checkout.session.async_payment_succeeded** event.
+- If the bank declines it, Paymattic marks it as failed through the **checkout.session.async_payment_failed** event. If it was the first payment of a subscription, Paymattic also cancels that subscription in Stripe, so the customer isn't charged again.
+
+Your emails and integrations follow the real payment result, not the moment your customer clicked pay.
+
+The **Stripe Settings** page shows a **Using SEPA Direct Debit? Update your Stripe webhook.** notice as a reminder. Once you add both events to your webhook, you can close the notice.
 :::
 
 Once you select all the suggested **Webhook Events**, Click the **Continue** button.
