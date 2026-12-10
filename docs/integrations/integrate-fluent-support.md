@@ -14,7 +14,7 @@ First, go to **Integrations** from the **Paymattic Navbar**, search for **Fluent
 
 Before starting the process, ensure you **Installed** and **Activated** the **Fluent Support Plugin** in your WordPress Site.
 
-:::warning Pro Feature
+:::warning Remember
 Learn how to install and activate the [Fluent Support Free](https://fluentsupport.com/docs/how-to-install-activate-fluent-support/) or [Fluent Support Pro](https://fluentsupport.com/docs/upgrade-to-fluent-support-pro-add-on/) version.
 :::
 

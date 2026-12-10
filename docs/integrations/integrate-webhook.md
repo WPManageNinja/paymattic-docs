@@ -7,6 +7,10 @@ category: "Integrations"
 
 [Paymattic](https://paymattic.com/) has another exciting feature, which is **Webhook Integration** to increase the performance of your payment form. This article will guide you through integrating **Webhook** in your **WordPress** **Site** with **Paymattic**.
 
+:::warning Pro Feature
+Webhook integration is a Premium Feature of the Paymattic Plugin. You need Paymattic Pro to use this integration.
+:::
+
 ## Enable Fluent Webhook Integration
 
 

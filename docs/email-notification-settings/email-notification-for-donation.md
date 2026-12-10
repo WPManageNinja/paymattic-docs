@@ -7,6 +7,10 @@ description: ""
 
 Paymattic allows you to automate email notifications for every donation made through your forms. These notifications ensure that both the admin and the donor receive essential confirmation messages and payment details without any manual effort. In this guide, you’ll learn how to enable global email notifications and configure them specifically for your donation forms.
 
+:::warning Pro Feature
+Email Notification is a Premium Feature of the Paymattic Plugin. You need Paymattic Pro to use this feature.
+:::
+
 ## Enabling Global Email Notification
 
 To enable this Email notification, go to your **Paymattic Settings**, then select the **User Dashboard** tab.

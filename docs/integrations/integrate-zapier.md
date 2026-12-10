@@ -7,6 +7,10 @@ category: "Integrations"
 
 [Paymattic](https://paymattic.com/) integrates [Zapier](https://zapier.com/) a cool automation tool that helps you push submitted data automatically to multiple apps. This article will guide you through integrating **Zapier** into your **WordPress** **Site** with **Paymattic**.
 
+:::warning Pro Feature
+Zapier integration is a Premium Feature of the Paymattic Plugin. You need Paymattic Pro to use this integration.
+:::
+
 ## Enable Zapier Integration 
 
 

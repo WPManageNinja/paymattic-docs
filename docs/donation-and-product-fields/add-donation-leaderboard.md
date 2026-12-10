@@ -6,6 +6,10 @@ category: "Donation and Product Fields"
 
 [Paymattic](https://paymattic.com/) allows you to create and display an engaging donation leaderboard on your WordPress site. This feature helps track donations, showcase top contributors, and encourage donor participation. This guide will show you how to set up and customize your donation leaderboard.
 
+:::warning Pro Feature
+Donation Leaderboard is a Premium Feature of the Paymattic Plugin. You need Paymattic Pro to use this feature.
+:::
+
 ::: tip Benefits
 1. Increase donor engagement
 2. Create healthy competition

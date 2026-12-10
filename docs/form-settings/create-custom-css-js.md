@@ -7,6 +7,10 @@ category: "Form Settings"
 
 [Paymattic](https://paymattic.com/) offers the **Custom CSS/JS** feature, which enables you to create custom CSS or JS for a specific form in Paymattic. This allows you to add personalized styles or scripts to your form to meet your specific preferences. This article will guide you through Creating Custom CSS or JS with Paymattic.
 
+:::warning Pro Feature
+Custom CSS/JS is a Premium Feature of the Paymattic Plugin. You need Paymattic Pro to use this feature.
+:::
+
 ## Creating Custom CSS/JS in a Form
 
 To learn how to create Custom CSS/JS for a specific form, follow the steps with the screenshots below –

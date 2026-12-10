@@ -7,6 +7,10 @@ category: "Customer Profile"
 
 The Customers section of [Paymattic](https://paymattic.com/) will allow you to view your customer profile/s in detail to understand them in a better way. You can see the list of all customers, individual subscription data, the amount spent, site permission status, customer engagement data, customer activity data, and many more. 
 
+:::warning Pro Feature
+The Customers section is a Premium Feature of the Paymattic Plugin. You need Paymattic Pro to use this feature.
+:::
+
 This article will guide you through using all the features of the Customers section of Paymattic.
 
 ## Access Customer Profiles

@@ -7,6 +7,10 @@ category: "Form Settings"
 
 In [Paymattic](https://paymattic.com/), the Scheduling settings option allows you to restrict the number of total form submissions, schedule the form to be active at a specific time range, and set mandatory login requirements. This article will guide you through the process of Scheduling and Restricting Forms in Paymattic.
 
+:::warning Pro Feature
+Form Scheduling and Restriction is a Premium Feature of the Paymattic Plugin. You need Paymattic Pro to use this feature.
+:::
+
 ## Scheduling & Restricting Form Submissions
 
 To learn how to schedule forms and restrict/limit the amount of form submissions/entries, follow the steps with the screenshots below –

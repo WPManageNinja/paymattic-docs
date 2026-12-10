@@ -7,6 +7,10 @@ category: "Form Editor"
 
 [Paymattic](https://paymattic.com/) offers the Conditional Logic feature inside fields to display them based on specific action/s you set for your forms. This article will guide you through Using Conditional Logic in Form Fields with Paymattic.
 
+:::warning Pro Feature
+Conditional Logic is a Premium Feature of the Paymattic Plugin. You need Paymattic Pro to use this feature.
+:::
+
 ## Conditional Logic In A Form
 
 First, go to the **All Forms** section from the **Pymattic Navbar**, choose a **Form**, and click the **Pencil/Edit** icon to open the **Editor** page of that form.

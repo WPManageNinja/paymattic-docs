@@ -7,6 +7,10 @@ description: ""
 
 You can enable **Email Notification** for customers who cancel their subscriptions from Paymattic. This subscription cancel email notification will only work on **Stripe** and **PayPal**. This feature lets you send notifications to the Admin and the User.
 
+:::warning Pro Feature
+Subscription Cancel Email Notification is a Premium Feature of the Paymattic Plugin. You need Paymattic Pro to use this feature.
+:::
+
 In this guideline, we will show you how you can enable this Email Notification.
 
 ## Enable Email Notification

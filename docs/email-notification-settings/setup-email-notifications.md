@@ -7,6 +7,10 @@ category: "Email Notification Settings"
 
 [Paymattic](https://paymattic.com/) allows you to configure email notifications for both users and administrators. Users can receive copies of their form submissions, while administrators can set up custom automated notifications.
 
+:::warning Pro Feature
+Email Notification is a Premium Feature of the Paymattic Plugin. You need Paymattic Pro to use this feature.
+:::
+
 :::warning Remember
 You should configure any SMTP Plugin in your WordPress Site to ensure reliable email delivery without hassle.
 

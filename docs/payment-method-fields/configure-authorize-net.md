@@ -6,6 +6,10 @@ category: "Payment Method Fields"
 
 [Authorize.net](https://www.authorize.net/) is a powerful payment plugin that allows you to secure and efficient transactions for your forms, subscriptions, or e-commerce needs. This article will guide you through **configuring** **Authorize.net** in your **WordPress** **Site** with the **Paymattic** plugin.
 
+:::warning Pro Feature
+Authorize.net is a Premium Feature of the Paymattic Plugin. You need Paymattic Pro to use this payment gateway.
+:::
+
 ## Configuring Authorize.net Payment Method 
 
 To learn how to configure the Authorize.net payment gateway through Paymattic, follow the steps with screenshots below:
