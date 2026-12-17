@@ -11,7 +11,7 @@ The Donation Progress Item is available in both free and pro versions:
 - **Free Features**: Basic progress bar and fixed amounts
 - **Pro Features**: 
   - Recurring donations
-  - Custom amount option
+  - Custom amount option, with an optional minimum
   
 Upgrade to [Paymattic Pro](/getting-started-with-paymattic/how-to-install-and-activate-paymattic-in-wordpress) to access all features.
 :::
@@ -79,6 +79,22 @@ Here, you can create a list of suggested, fixed-price donation amounts (e.g., $1
 > **Note:** This is a Paymattic Pro feature.
 
 Check this option to allow donors to enter a custom amount they wish to contribute, in addition to or instead of the predefined amounts.
+
+#### Minimum custom amount
+> **Note:** This is a Paymattic Pro feature, available from version 4.6.30.
+
+Set the lowest custom amount you want to accept. This helps you avoid very small donations that are mostly lost to processing fees. This option appears only when **Allow custom amount** is checked.
+
+* If a donor types a lower amount, the form shows a **Minimum custom amount** message below the field, and the donation cannot be submitted.
+* Your **Predefined donation amounts** are not affected. Donors can still choose a predefined amount that is below the minimum.
+* The minimum applies to both one-time and recurring donations.
+* Leave the field empty or set it to **0** if you do not want a minimum.
+
+For example, if you set the minimum to **10**, a donor can enter $10 or more, but a custom amount of $5 is rejected.
+
+::: tip
+If your form has a [Currency Switcher](/add-currency-switcher) field, the minimum is converted to the currency the donor selects.
+:::
 
 #### Default donation amount
 From your list of **Predefined donation amounts**, you can select one to be highlighted as the default or recommended option when the form first loads.

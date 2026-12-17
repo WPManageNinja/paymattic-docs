@@ -7,6 +7,25 @@ category: "Change Log"
 
 Stay updated with the latest improvements, new features, bug fixes, and performance enhancements in Paymattic.
 
+## Version 4.6.30
+
+_Released on December 17, 2026_
+
+:::tabs
+== ✨ New Features
+- Adds Minimum custom amount setting for donation items.
+
+== 🚀 Improvements
+- Improves Leaderboard loads faster and shows the right top donors and dates.
+- Improves Dynamic payment item calculation with server-side price checks.
+- Improves Pro translations now use the Pro text domain (`wp-payment-form-pro`). If you translated Pro text yourself, check that your translations still appear after updating.
+
+== 🐞 Bug Fixes
+- Fixes Security hardening from our regular security audit.
+:::
+
+---
+
 ## Version 4.6.29
 
 _Released on December 4, 2026_

@@ -57,7 +57,7 @@ The settings options are identical whether you configure them globally or per fo
    - Each template offers different visual layouts
 
 2. **Visibility Options**:
-   - **Disable**: Turn off leaderboard display
+   - **Disable**: Turn off leaderboard display. In a form's own settings, turn the **Visibility Of Donation Leaderboard** switch off to hide that form's leaderboard
    - **For all forms**: Show combined donations across all forms
    - **For specific form**: Display donations from a selected form only
 
@@ -73,9 +73,20 @@ The settings options are identical whether you configure them globally or per fo
    - **Top Donor First**: Sort by donation amount (highest to lowest)
    - **Newest First**: Sort by donation date (newest to oldest)
 
-2. **Minimum Requirements**:
-   - Set initial raised amount threshold
-   - Filter out donations below the threshold
+2. **Initial Raised Amount**:
+   - Enter an amount you have already raised, such as offline donations
+   - This amount is added to the total raised shown on the leaderboard
+
+### How Donations Are Counted
+
+- Only **paid** donations made through the [Donation Progress Item](/add-donation-progress) field are counted. Pending and failed payments are not included.
+- Donations made with the same email address are grouped under one donor.
+- The total raised and the number of donations include all donors, not only the ones shown on the current page.
+- The leaderboard lists up to 100 donors. Visitors can click **Load More** to see more donors, up to this limit.
+
+::: tip
+If your leaderboard shows the wrong totals or top donors, or still appears after you disable it for a form, update Paymattic to version 4.6.30 or later.
+:::
 
 ## Adding the Leaderboard to Your Site
 

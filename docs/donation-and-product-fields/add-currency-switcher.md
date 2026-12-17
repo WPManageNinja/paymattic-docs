@@ -60,6 +60,10 @@ Now, a pop-up page will appear with various settings options for customizing the
 
 - **Display Type**: With this option, you can set whether you want to set the currency selection type as a **Radio** button or **Select** (dropdown list). 
 
+::: tip
+If you set a [Minimum custom amount](/add-donation-progress#minimum-custom-amount) in the Donation Progress Item field, it is converted to the currency the donor selects.
+:::
+
 ::: warning
 But, to make the Currency Switcher functional, you must **Configure the API Key** in the General Settings of Paymattic and add the [Donation Progress Item](/donation-and-product-fields/how-to-add-donation-progress-item-in-wordpress-with-paymattic) field in your form.
 :::

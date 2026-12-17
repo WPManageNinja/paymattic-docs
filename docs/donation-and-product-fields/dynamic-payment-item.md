@@ -58,9 +58,11 @@ All the Settings under the General Tab mentioned in the below screenshot are bri
 
 **B. Enable Calculation**: Now, click the checkbox to enable the **Calculation Feature**. Then, add the desired equation under the **Calculation Expression** box to ensure what calculation you want to perform. 
 
-First, click the **Document Icon** on the right side to add the available input fields on which you want to perform the calculation. Then, you can use the desired mathematical operators (+, -, *, /, %) in your expression. 
+First, click the **Insert Placeholder** button on the right side to add the available input fields on which you want to perform the calculation. Then, you can use the desired mathematical operators (+, -, *, /, %) in your expression. 
 
 **For example**, in the screenshot below, you can see that I used the **"{input.payment_item} + 5"** as **Calculation Expression** to add a delivery charge to the items' price. As a result, when users select an item during form-filling, they will see both the original price and the total price (including the delivery charge) for the chosen item. 
+
+**C. Enable Additional Checks**: Keep this option on to protect your prices. When a user submits the form, Paymattic calculates the amount again on your server and compares it with the submitted amount. If the two do not match, the submission is stopped. This option appears only when **Enable Calculation** is checked, and it is on by default for new **Dynamic Payment Item** fields.
 
 Once you finish, click the **Update** button to save all your configuration.
 
